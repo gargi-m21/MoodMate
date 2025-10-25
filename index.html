@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MoodMate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>MoodMate 💫</h1>
+  <p>How are you feeling today?</p>
+
+  <div class="mood-buttons">
+    <button onclick="showMood('happy')">😊 Happy</button>
+    <button onclick="showMood('sad')">😢 Sad</button>
+    <button onclick="showMood('angry')">😡 Angry</button>
+    <button onclick="showMood('tired')">😴 Tired</button>
+    <button onclick="showMood('stressed')">😰 Stressed</button>
+  </div>
+
+  <div id="result"></div>
+
+  <button id="reset" onclick="resetMood()">Reset</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
